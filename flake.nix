@@ -56,7 +56,7 @@
           common = {
             version = "0.1.1";
             src = runtimeSource;
-            cargoHash = "sha256-+YMK07dxYKmL3ere4itdlmh0nOLHCedEPiVSulkFsa4=";
+            cargoHash = "sha256-AtIKlhElnCRNwD4xjBMOyH9pzrzcyDmmdWeDHNbP1aM=";
           };
           runtime = pkgs.rustPlatform.buildRustPackage (
             common
@@ -114,7 +114,7 @@
             pname = "nu-plugin-nuvim-checks";
             version = "0.1.1";
             src = self;
-            cargoHash = "sha256-+YMK07dxYKmL3ere4itdlmh0nOLHCedEPiVSulkFsa4=";
+            cargoHash = "sha256-AtIKlhElnCRNwD4xjBMOyH9pzrzcyDmmdWeDHNbP1aM=";
             cargoBuildFlags = [
               "-p"
               "nu-plugin-nuvim"
